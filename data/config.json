@@ -1,14 +1,14 @@
 {
  "group": "Kelompok 2",
  "course": "Bahasa Asing",
- "lecturer": "(lecturer name)",
- "university": "(university name)",
+ "lecturer": "(Yusup Supyani, S.S., M.Hum.)",
+ "university": "(universitas Muhammadiyah Sukabumi)",
  "year": 2026,
  "formUrl": "https://forms.gle/Wt1qKZ6oyJdcdB2q7",
  "isDummyData": true,
  "video": {
   "type": "youtube",
-  "url": "",
+  "url": "https://youtu.be/3ZltabzNSDs?si=rRmfbjVTXmmvx6nI",
   "file": "assets/video/presentasi.mp4",
   "poster": ""
  },
