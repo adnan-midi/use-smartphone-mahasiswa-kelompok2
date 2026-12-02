@@ -2,7 +2,7 @@
 
 Website proyek PjBL Bahasa Asing, **Kelompok 2**: fokus Kelompok 2: nomofobia dan kecanduan smartphone, dengan video edukasi 1-3 menit dalam bahasa Inggris. HTML, CSS, dan JavaScript murni, tanpa build.
 
-**Demo:** https://USERNAME.github.io/NAMA-REPO/
+**Demo:** https://adnan-midi.github.io/use-smartphone-mahasiswa-kelompok2/
 
 ## Fitur
 Hero ilustrasi SVG, analisis silang, skor ketergantungan, tema jawaban terbuka, tips wellbeing, kuis mini, glosarium, lightbox galeri, QR code survei, mode gelap/terang, ID/EN, profil tim, survei dan tombol Google Forms, analisis interaktif (grafik, tabel urut, kesimpulan otomatis, unduh CSV), video, galeri, arsip dokumen/skrip, referensi.
