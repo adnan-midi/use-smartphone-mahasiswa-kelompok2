@@ -1,7 +1,7 @@
 [
  {
-  "name": "Adnan",
-  "nim": "(isi NIM)",
+  "name": "Adnan Midiyarta",
+  "nim": "26305210..",
   "role": "Ketua & Koordinator",
   "badge": "Kelompok 2",
   "photo": "assets/images/team/adnan.svg",
@@ -12,8 +12,8 @@
   ]
  },
  {
-  "name": "Rizky Pratama",
-  "nim": "(isi NIM)",
+  "name": "Teguh",
+  "nim": "26305210..",
   "role": "Penyusun Kuesioner",
   "photo": "assets/images/team/a2.svg",
   "tasks": [
@@ -23,7 +23,7 @@
   ]
  },
  {
-  "name": "Salsabila Putri",
+  "name": "Abdillah",
   "nim": "(isi NIM)",
   "role": "Analis Data",
   "photo": "assets/images/team/a3.svg",
@@ -34,8 +34,8 @@
   ]
  },
  {
-  "name": "Dimas Anggara",
-  "nim": "(isi NIM)",
+  "name": "Adli",
+  "nim": "26305210..",
   "role": "Desainer Website",
   "photo": "assets/images/team/a4.svg",
   "tasks": [
@@ -45,7 +45,7 @@
   ]
  },
  {
-  "name": "Nabila Rahma",
+  "name": "Ghifar",
   "nim": "(isi NIM)",
   "role": "Editor Video",
   "photo": "assets/images/team/a5.svg",
