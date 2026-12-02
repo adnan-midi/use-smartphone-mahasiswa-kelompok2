@@ -1,0 +1,204 @@
+[
+ {
+  "id": 1,
+  "section": "1",
+  "sectionEn": "Usage Duration & Frequency",
+  "sectionId": "Durasi & Frekuensi Penggunaan",
+  "en": "On average, how many hours per day do you spend using your smartphone? (Screen time)",
+  "idn": "Rata-rata berapa jam per hari Anda menggunakan smartphone? (Screen time)",
+  "optionsEn": [
+   "Less than 2 hours",
+   "2 – 4 hours",
+   "5 – 7 hours",
+   "More than 7 hours"
+  ],
+  "optionsId": [
+   "Kurang dari 2 jam",
+   "2–4 jam",
+   "5–7 jam",
+   "Lebih dari 7 jam"
+  ],
+  "multi": false,
+  "open": false
+ },
+ {
+  "id": 2,
+  "section": "1",
+  "sectionEn": "Usage Duration & Frequency",
+  "sectionId": "Durasi & Frekuensi Penggunaan",
+  "en": "How soon after waking up do you usually check your smartphone?",
+  "idn": "Seberapa cepat setelah bangun tidur Anda mengecek smartphone?",
+  "optionsEn": [
+   "Immediately (within 5 minutes)",
+   "Within 15 – 30 minutes",
+   "After 1 hour or more",
+   "Only when I need to use it"
+  ],
+  "optionsId": [
+   "Segera (dalam 5 menit)",
+   "Dalam 15–30 menit",
+   "Setelah 1 jam atau lebih",
+   "Hanya saat perlu"
+  ],
+  "multi": false,
+  "open": false
+ },
+ {
+  "id": 3,
+  "section": "1",
+  "sectionEn": "Usage Duration & Frequency",
+  "sectionId": "Durasi & Frekuensi Penggunaan",
+  "en": "How often do you check your phone while studying or attending a lecture?",
+  "idn": "Seberapa sering Anda mengecek ponsel saat belajar atau kuliah?",
+  "optionsEn": [
+   "Very frequently (every few minutes)",
+   "Occasionally (when I get a notification)",
+   "Rarely (only during breaks)",
+   "Never (I put it on silent/Do Not Disturb)"
+  ],
+  "optionsId": [
+   "Sangat sering (tiap beberapa menit)",
+   "Kadang-kadang (saat ada notifikasi)",
+   "Jarang (hanya saat istirahat)",
+   "Tidak pernah (mode senyap/Jangan Ganggu)"
+  ],
+  "multi": false,
+  "open": false
+ },
+ {
+  "id": 4,
+  "section": "2",
+  "sectionEn": "App Preferences & Purpose",
+  "sectionId": "Preferensi & Tujuan Aplikasi",
+  "en": "Which category of apps do you spend the most time on? (Choose top 2)",
+  "idn": "Kategori aplikasi apa yang paling banyak Anda gunakan? (Pilih 2 teratas)",
+  "optionsEn": [
+   "Social Media (Instagram, TikTok, X, etc.)",
+   "Messaging & Communication (WhatsApp, Line, Telegram, etc.)",
+   "Entertainment & Streaming (YouTube, Netflix, Spotify, etc.)",
+   "Gaming",
+   "Academic & Productivity (Google Docs, Notion, Zoom, etc.)"
+  ],
+  "optionsId": [
+   "Media Sosial (Instagram, TikTok, X, dll.)",
+   "Pesan & Komunikasi (WhatsApp, Line, Telegram, dll.)",
+   "Hiburan & Streaming (YouTube, Netflix, Spotify, dll.)",
+   "Gaming",
+   "Akademik & Produktivitas (Google Docs, Notion, Zoom, dll.)"
+  ],
+  "multi": true,
+  "open": false
+ },
+ {
+  "id": 5,
+  "section": "2",
+  "sectionEn": "App Preferences & Purpose",
+  "sectionId": "Preferensi & Tujuan Aplikasi",
+  "en": "What is your primary reason for using your smartphone during the day?",
+  "idn": "Apa alasan utama Anda menggunakan smartphone di siang hari?",
+  "optionsEn": [
+   "Staying connected with friends and family",
+   "Entertainment and relieving stress",
+   "Academic purposes and college assignments",
+   "Browsing news and current trends"
+  ],
+  "optionsId": [
+   "Terhubung dengan teman dan keluarga",
+   "Hiburan dan melepas stres",
+   "Keperluan akademik dan tugas kuliah",
+   "Membaca berita dan tren terkini"
+  ],
+  "multi": false,
+  "open": false
+ },
+ {
+  "id": 6,
+  "section": "3",
+  "sectionEn": "Impact on Sleep & Well-being",
+  "sectionId": "Dampak pada Tidur & Kesejahteraan",
+  "en": "Do you use your smartphone in bed right before going to sleep?",
+  "idn": "Apakah Anda memakai smartphone di tempat tidur sebelum tidur?",
+  "optionsEn": [
+   "Yes, every night for more than 30 minutes",
+   "Yes, every night for less than 30 minutes",
+   "Sometimes",
+   "Rarely or never"
+  ],
+  "optionsId": [
+   "Ya, setiap malam lebih dari 30 menit",
+   "Ya, setiap malam kurang dari 30 menit",
+   "Kadang-kadang",
+   "Jarang atau tidak pernah"
+  ],
+  "multi": false,
+  "open": false
+ },
+ {
+  "id": 7,
+  "section": "3",
+  "sectionEn": "Impact on Sleep & Well-being",
+  "sectionId": "Dampak pada Tidur & Kesejahteraan",
+  "en": "Have you ever experienced sleep deprivation or stayed up late because of using your smartphone?",
+  "idn": "Pernahkah Anda kurang tidur atau begadang karena smartphone?",
+  "optionsEn": [
+   "Yes, frequently",
+   "Yes, occasionally",
+   "Rarely",
+   "Never"
+  ],
+  "optionsId": [
+   "Ya, sering",
+   "Ya, kadang-kadang",
+   "Jarang",
+   "Tidak pernah"
+  ],
+  "multi": false,
+  "open": false
+ },
+ {
+  "id": 8,
+  "section": "3",
+  "sectionEn": "Impact on Sleep & Well-being",
+  "sectionId": "Dampak pada Tidur & Kesejahteraan",
+  "en": "How do you feel when you forget to bring your smartphone or run out of battery while on campus?",
+  "idn": "Bagaimana perasaan Anda saat lupa membawa smartphone atau baterai habis di kampus?",
+  "optionsEn": [
+   "Anxious or disconnected",
+   "Slightly inconvenienced, especially for academic tasks",
+   "Neutral / It doesn't bother me much",
+   "Relieved (a nice break from screens)"
+  ],
+  "optionsId": [
+   "Cemas atau merasa terputus",
+   "Sedikit terganggu, terutama untuk tugas akademik",
+   "Netral / tidak terlalu masalah",
+   "Lega (istirahat dari layar)"
+  ],
+  "multi": false,
+  "open": false
+ },
+ {
+  "id": 9,
+  "section": "4",
+  "sectionEn": "Self-Reflection & Control",
+  "sectionId": "Refleksi Diri & Kontrol",
+  "en": "In your opinion, how does your smartphone usage affect your academic productivity?",
+  "idn": "Menurut Anda, bagaimana penggunaan smartphone memengaruhi produktivitas akademik Anda?",
+  "optionsEn": [],
+  "optionsId": [],
+  "multi": false,
+  "open": true
+ },
+ {
+  "id": 10,
+  "section": "4",
+  "sectionEn": "Self-Reflection & Control",
+  "sectionId": "Refleksi Diri & Kontrol",
+  "en": "Have you ever tried to limit your screen time? If yes, what method worked best for you?",
+  "idn": "Pernahkah Anda mencoba membatasi screen time? Jika ya, metode apa yang paling berhasil?",
+  "optionsEn": [],
+  "optionsId": [],
+  "multi": false,
+  "open": true
+ }
+]

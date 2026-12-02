@@ -1,0 +1,17 @@
+{
+ "group": "Kelompok 2",
+ "course": "Bahasa Asing",
+ "lecturer": "(lecturer name)",
+ "university": "(university name)",
+ "year": 2026,
+ "formUrl": "https://forms.gle/Wt1qKZ6oyJdcdB2q7",
+ "isDummyData": true,
+ "video": {
+  "type": "youtube",
+  "url": "",
+  "file": "assets/video/presentasi.mp4",
+  "poster": ""
+ },
+ "repoUrl": "https://github.com/USERNAME/NAMA-REPO",
+ "project": "The Smartphone Chronicles: Balancing Connection and Distraction"
+}

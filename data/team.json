@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Adnan",
+  "nim": "(isi NIM)",
+  "role": "Ketua & Koordinator",
+  "badge": "Kelompok 2",
+  "photo": "assets/images/team/adnan.svg",
+  "tasks": [
+   "Mengoordinasi seluruh tim",
+   "Menyusun jadwal dan pembagian tugas",
+   "Menyatukan hasil akhir proyek"
+  ]
+ },
+ {
+  "name": "Rizky Pratama",
+  "nim": "(isi NIM)",
+  "role": "Penyusun Kuesioner",
+  "photo": "assets/images/team/a2.svg",
+  "tasks": [
+   "Menyusun 10 pertanyaan survei",
+   "Membuat Google Forms",
+   "Menyebarkan survei ke responden"
+  ]
+ },
+ {
+  "name": "Salsabila Putri",
+  "nim": "(isi NIM)",
+  "role": "Analis Data",
+  "photo": "assets/images/team/a3.svg",
+  "tasks": [
+   "Merekap hasil survei",
+   "Membuat tabel dan grafik",
+   "Menulis interpretasi data"
+  ]
+ },
+ {
+  "name": "Dimas Anggara",
+  "nim": "(isi NIM)",
+  "role": "Desainer Website",
+  "photo": "assets/images/team/a4.svg",
+  "tasks": [
+   "Merancang tampilan website",
+   "Mengisi konten halaman",
+   "Menguji di HP dan laptop"
+  ]
+ },
+ {
+  "name": "Nabila Rahma",
+  "nim": "(isi NIM)",
+  "role": "Editor Video",
+  "photo": "assets/images/team/a5.svg",
+  "tasks": [
+   "Menulis naskah video",
+   "Merekam dan menyunting video",
+   "Mengunggah video presentasi"
+  ]
+ }
+]
