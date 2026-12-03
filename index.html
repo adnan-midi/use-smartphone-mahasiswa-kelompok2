@@ -60,12 +60,18 @@
 <section id="analisis"><h2 data-id="Analisis hasil">Results analysis</h2>
 <p id="dummy" class="warn" data-id="Data contoh. Ganti data/survey-responses.csv dengan hasil asli, lalu ubah isDummyData menjadi false di data/config.json." hidden>Sample data. Replace data/survey-responses.csv with the real results, then set isDummyData to false in data/config.json.</p>
 <label class="btn small"><span data-id="Pratinjau CSV lokal">Preview local CSV</span><input type="file" id="csvIn" accept=".csv" hidden></label>
+<p id="nwarn" class="warn" hidden></p>
 <div class="stats" id="stats"></div>
 <div class="ctrl"><select id="qSel" aria-label="Choose a question"></select><button class="btn small" id="chType" data-id="Ganti grafik">Switch chart</button><button class="btn small" id="dl" data-id="Unduh tabel CSV">Download table CSV</button><button class="btn small" onclick="print()" data-id="Cetak / PDF">Print / PDF</button></div>
 <div class="split"><div class="chartbox"><canvas id="chart" aria-label="Survey results chart" role="img"></canvas></div>
 <div class="tablewrap"><table id="tbl"><thead><tr><th data-k="o" data-id="Opsi">Option</th><th data-k="n" data-id="Jumlah">Count</th><th data-k="p" data-id="Persen">Percent</th><th>Bar</th></tr></thead><tbody></tbody><tfoot></tfoot></table><p class="muted" id="tnote"></p></div></div>
 <h3 data-id="Temuan (komentar data otomatis)">Findings (automatic data commentary)</h3><ul id="concl" class="wide list"></ul></section>
 
+<section id="konteks"><h2 data-id="Hasil kami dan penelitian lain">Our results and other research</h2>
+<p class="wide" data-id="Survei kami hanya 7 responden (studi awal), jadi kami menempatkannya berdampingan dengan penelitian terpublikasi. Data penelitian lain tidak pernah dicampur ke angka survei kami.">Our survey has only 7 respondents (a pilot study), so we place it next to published research. The other studies are never mixed into our own numbers.</p>
+<div class="grid cards"><div class="card"><div class="ic">📊</div><h3>Nomophobia</h3><p>A review of 28 studies (over 11,000 university students) found 24% mild, 56% moderate, and 17% severe nomophobia (Tuco et al., 2023). In our pilot, 0 of 7 felt anxious without their phone.</p></div>
+<div class="card"><div class="ic">🌙</div><h3>Sleep</h3><p>In a study of 369 Vietnamese university students, 48.8% had poor sleep quality, and device use over 30 minutes near bedtime was linked to poorer sleep (Pham et al., 2021). In our pilot, 6 of 7 stayed up late because of their phone.</p></div>
+<div class="card"><div class="ic">🛏️</div><h3>Phone-free bedroom</h3><p>A 2025 study in Saudi Arabia suggests a smartphone-free bedroom as a way to improve sleep hygiene. This matches our detox tip about charging the phone away from the bed.</p></div></div></section>
 <section id="lanjut"><h2 data-id="Wawasan lanjutan">Deeper insights</h2>
 <h3 data-id="Analisis silang">Cross-tabulation</h3><div class="ctrl"><select id="xSel" aria-label="Choose a cross-tab"></select></div>
 <div class="tablewrap"><table id="xtab"></table></div><p class="muted" data-id="Angka = jumlah responden. Warna lebih pekat = jumlah lebih banyak. Kategori aplikasi boleh dipilih 2, jadi satu responden bisa terhitung di dua baris.">Numbers = respondents. Darker color = higher count. Respondents could pick 2 app categories, so one person can appear in two rows.</p>
