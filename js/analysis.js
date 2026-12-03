@@ -3,7 +3,10 @@ let ROWS=[],CH=null,CTYPE='bar',SORT={k:'n',d:-1};
 const pct=(n,t)=>t?Math.round(n/t*1000)/10:0;
 
 function parseRows(csv){const p=Papa.parse(csv,{header:false,skipEmptyLines:true}).data;
- const off=/timestamp|waktu|cap/i.test(p[0][0])?1:0;return p.slice(1).map(r=>r.slice(off))}
+ // Cocokkan kolom lewat nomor di judul ("1.", "2.", ...), jadi kolom tambahan seperti Fakultas/Prodi tidak mengacaukan data
+ const col={};p[0].forEach((h,i)=>{const m=String(h).replace(/[\u200b\s]/g,'').match(/^(\d+)\./);if(m&&!(m[1] in col))col[m[1]]=i});
+ const off=/timestamp|waktu|cap/i.test(p[0][0])?1:0;
+ return p.slice(1).map(r=>QS.map((q,k)=>r[col[k+1]!==undefined?col[k+1]:k+off]??''))}
 // Hitung opsi dengan mencocokkan teks opsi di dalam sel (aman untuk jawaban pilih-2 yang mengandung koma)
 function count(qi){const q=QS[qi],out=q.optionsEn.map((o,i)=>({o:(LANG==='id'?q.optionsId:q.optionsEn)[i],n:ROWS.filter(r=>(r[qi]||'').includes(o)).length}));return out}
 function share(qi,key){const c=count(qi),t=c.reduce((a,b)=>a+b.n,0);return c.map(x=>({...x,p:pct(x.n,key==='resp'?ROWS.length:t)}))}
@@ -32,7 +35,7 @@ function drawConcl(){const a=share(0,'t').sort((x,y)=>y.n-x.n)[0],ap=share(3,'re
  tr(`${nm}% feel anxious or disconnected without their phone, a sign of nomophobia.`,`${nm}% merasa cemas atau terputus tanpa HP, tanda nomophobia.`)].map(x=>`<li>${esc(x)}</li>`).join('')}
 function onLang(){if(!ROWS.length)return;renderAll();if(typeof drawQuiz==='function')drawQuiz()}
 function renderAll(){const keepQ=$('#qSel').value;$('#qSel').innerHTML=QS.filter(q=>!q.open).map(q=>`<option value="${q.id-1}">${q.id}. ${esc((LANG==='id'?q.idn:q.en).slice(0,60))}</option>`).join('');
- if(keepQ)$('#qSel').value=keepQ;drawStats();drawConcl();drawTable(+$('#qSel').value||0);if(window.drawExtra)drawExtra()}
+ if(keepQ)$('#qSel').value=keepQ;drawStats();{const w=$('#nwarn');w.hidden=ROWS.length>=30;w.textContent=tr(`Small sample (n=${ROWS.length}): treat the percentages as a rough picture, not as proof.`,`Sampel kecil (n=${ROWS.length}): anggap persentase sebagai gambaran kasar, bukan bukti.`)}drawConcl();drawTable(+$('#qSel').value||0);if(window.drawExtra)drawExtra()}
 function initAnalysis(cfg){
  $('#dummy').hidden=!cfg.isDummyData;
  fetch('data/survey-responses.csv').then(r=>r.text()).then(t=>{ROWS=parseRows(t);renderAll()});
