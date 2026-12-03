@@ -5,7 +5,7 @@
  "university": "(university name)",
  "year": 2026,
  "formUrl": "https://forms.gle/Wt1qKZ6oyJdcdB2q7",
- "isDummyData": true,
+ "isDummyData": false,
  "video": {
   "type": "youtube",
   "url": "",
