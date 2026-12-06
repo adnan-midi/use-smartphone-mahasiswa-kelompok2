@@ -1,17 +1,17 @@
 {
  "group": "Kelompok 2",
  "course": "Bahasa Asing",
- "lecturer": "(lecturer name)",
- "university": "(university name)",
+ "lecturer": "Yusup Supyani, S.S., M.Hum.",
+ "university": "University of Muhammadiyah Sukabumi",
  "year": 2026,
  "formUrl": "https://forms.gle/Wt1qKZ6oyJdcdB2q7",
  "isDummyData": false,
  "video": {
   "type": "youtube",
-  "url": "",
+  "url": "https://youtube.com/shorts/oa-RQGZAIqY?feature=share",
   "file": "assets/video/presentasi.mp4",
   "poster": ""
  },
- "repoUrl": "https://github.com/USERNAME/NAMA-REPO",
+ "repoUrl": "https://adnan-midi.github.io/use-smartphone-mahasiswa-kelompok2/",
  "project": "The Smartphone Chronicles: Balancing Connection and Distraction"
 }
