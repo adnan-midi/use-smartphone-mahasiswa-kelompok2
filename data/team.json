@@ -5,49 +5,29 @@
   "role": "Koordinator, Editor, Desain website",
   "badge": "Kelompok 2",
   "photo": "assets/images/team/adnan.svg",
-  "tasks": [
-   "Mengoordinasi seluruh tim",
-   "Menyusun jadwal dan pembagian tugas",
-   "Menyatukan hasil akhir proyek"
-  ]
  },
  {
   "name": "Teguh",
   "nim": "26305210..",
   "role": "Penyusun Kuesioner",
   "photo": "assets/images/team/a2.svg",
-  "tasks": [
-   "Menyusn 10 pertanyaan survei",
-   "Membuat Google Forms",
-   "Menyebarkan survei ke responden"
-  ]
  },
  {
   "name": "Abdillah",
   "nim": "26305210..",
   "role": "Interviewer",
   "photo": "assets/images/team/a3.svg",
-  "tasks": [
-   "Menyebarkan survei ke responden"
-  ]
  },
  {
   "name": "Adli",
   "nim": "26305210..",
   "role": "Perekam audio",
   "photo": "assets/images/team/a4.svg",
-  "tasks": [
-   "Menyebarkan survei ke responden"
-  ]
  },
  {
   "name": "Ghifar",
   "nim": "26305210..",
   "role": "Cameraman Video",
   "photo": "assets/images/team/a5.svg",
-  "tasks": [
-   "Menyebarkan survei ke responden",
-   "Merekam video"
-  ]
  }
 ]
