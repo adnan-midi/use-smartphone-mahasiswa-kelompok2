@@ -2,7 +2,7 @@
  {
   "name": "Adnan Midiyarta",
   "nim": "26305210..",
-  "role": "Koordinator",
+  "role": "Koordinator, Editor, Desain website",
   "badge": "Kelompok 2",
   "photo": "assets/images/team/adnan.svg",
   "tasks": [
@@ -17,42 +17,34 @@
   "role": "Penyusun Kuesioner",
   "photo": "assets/images/team/a2.svg",
   "tasks": [
-   "Menyusun 10 pertanyaan survei",
+   "Menyusn 10 pertanyaan survei",
    "Membuat Google Forms",
    "Menyebarkan survei ke responden"
   ]
  },
  {
   "name": "Abdillah",
-  "nim": "(isi NIM)",
-  "role": "Analis Data",
+  "nim": "26305210..",
+  "role": "Interviewer",
   "photo": "assets/images/team/a3.svg",
   "tasks": [
-   "Merekap hasil survei",
-   "Membuat tabel dan grafik",
-   "Menulis interpretasi data"
+   "Menyebarkan survei ke responden"
   ]
  },
  {
   "name": "Adli",
   "nim": "26305210..",
-  "role": "Desainer Website",
+  "role": "",
   "photo": "assets/images/team/a4.svg",
-  "tasks": [
-   "Merancang tampilan website",
-   "Mengisi konten halaman",
-   "Menguji di HP dan laptop"
-  ]
  },
  {
   "name": "Ghifar",
   "nim": "(isi NIM)",
-  "role": "Editor Video",
+  "role": "Cameraman Video",
   "photo": "assets/images/team/a5.svg",
   "tasks": [
-   "Menulis naskah video",
-   "Merekam dan menyunting video",
-   "Mengunggah video presentasi"
+   "Menyebarkan survei ke responden",
+   "Merekam video"
   ]
  }
 ]
